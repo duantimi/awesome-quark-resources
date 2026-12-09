@@ -2,16 +2,16 @@
 
 > 夸克网盘精品资源清单 · 按分区整理 · 公开分享链接
 
-![resources](https://img.shields.io/badge/resources-206-brightgreen)
+![resources](https://img.shields.io/badge/resources-207-brightgreen)
 ![quark](https://img.shields.io/badge/pan-quark.cn-orange)
 ![updated](https://img.shields.io/badge/updated-2026-11-20-blue)
 
-本项目汇总了 **206** 个夸克网盘公开分享资源，按主题分为 5 个分区，方便检索与转存。链接为公开分享，长期有效；若失效欢迎提 Issue 反馈。
+本项目汇总了 **207** 个夸克网盘公开分享资源，按主题分为 5 个分区，方便检索与转存。链接为公开分享，长期有效；若失效欢迎提 Issue 反馈。
 
 ## 📑 目录
 
 - [🎮 游戏（3）](#game)
-- [📚 学习（127）](#study)
+- [📚 学习（128）](#study)
 - [🛠️ 软件（37）](#software)
 - [🎨 素材（26）](#material)
 - [🎬 影音（13）](#media)
@@ -28,7 +28,7 @@
 
 ## 📚 学习
 
-> 共 127 个资源
+> 共 128 个资源
 
 | # | 资源名称 | 分享链接 |
 |---:|---|---|
@@ -159,6 +159,7 @@
 | 125 | Libtv短剧进阶课，掌握AI短剧工业化制作全流程 | [打开](https://pan.quark.cn/s/030de82130f9) |
 | 126 | 中国历史思维导图 (学生用) | [打开](https://pan.quark.cn/s/5e0eee4310c9) |
 | 127 | 高中100篇科技类英语时文阅读轻松搞定英语3500词 | [打开](https://pan.quark.cn/s/c30ea44632cc) |
+| 128 | 拉新项目资料｜Xpert专家社区拉新教程·普通人AI副业实操手册（2026年12月） | [打开](https://pan.quark.cn/s/6f4bd6be2826) |
 
 ## 🛠️ 软件
 

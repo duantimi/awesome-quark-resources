@@ -1,6 +1,6 @@
 # 资源清单
 
-> 206 个夸克网盘公开分享资源
+> 207 个夸克网盘公开分享资源
 
 ## <a id="game"></a>🎮 游戏 (3)
 
@@ -8,7 +8,7 @@
 2. [🎮 经典怀旧游戏exe安装包大合集](https://pan.quark.cn/s/b334f99e74f9)
 3. [生化危机8 村庄 v1.2.3.9 黄金版 豪华中文全DLC+国语配音+萝丝魅影DLC-佣兵模式](https://pan.quark.cn/s/1e5e17c1cd63)
 
-## <a id="study"></a>📚 学习 (127)
+## <a id="study"></a>📚 学习 (128)
 
 1. [龙游天地古法抓龙筋40集视频](https://pan.quark.cn/s/45bab38809af)
 2. [编绳手工DIY教程](https://pan.quark.cn/s/08f47a30c33c)
@@ -137,6 +137,7 @@
 125. [Libtv短剧进阶课，掌握AI短剧工业化制作全流程](https://pan.quark.cn/s/030de82130f9)
 126. [中国历史思维导图 (学生用)](https://pan.quark.cn/s/5e0eee4310c9)
 127. [高中100篇科技类英语时文阅读轻松搞定英语3500词](https://pan.quark.cn/s/c30ea44632cc)
+128. [拉新项目资料｜Xpert专家社区拉新教程·普通人AI副业实操手册（2026年12月）](https://pan.quark.cn/s/6f4bd6be2826)
 
 ## <a id="software"></a>🛠️ 软件 (37)
 
